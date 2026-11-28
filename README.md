@@ -70,8 +70,7 @@ source .venv/bin/activate
 3)Install required dependencies
 
 ```text
-python3 -m venv .venv
-source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
 4)Launch Jupyter Notebook
